@@ -210,7 +210,7 @@ export default function Requests() {
                         >
                           <option value="pending">Pending</option>
                           <option value="in_progress">In Progress</option>
-                          <option value="fixed">Resolved</option>
+                          <option value="fixed">fixed</option>
                         </select>
                         <button
                           type="button"
